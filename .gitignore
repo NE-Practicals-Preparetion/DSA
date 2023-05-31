@@ -12,6 +12,9 @@ bin/
 *.class
 
 # Ignore IDE-specific files
-.vscode/
 .idea/
 *.iml
+
+*.txt
+config.bat
+node_modules
